@@ -140,18 +140,6 @@ a:focus-visible {
   white-space: normal;
 }
 
-.profile-role {
-  margin-top: .75rem;
-  color: var(--ink);
-  font-weight: 700;
-  line-height: 1.45;
-}
-
-.profile-university {
-  margin-top: .25rem;
-  color: var(--muted);
-}
-
 .profile-links {
   display: flex;
   flex-wrap: wrap;
@@ -165,18 +153,9 @@ a:focus-visible {
 
 .profile-links .email { flex-basis: 100%; }
 
-.intro { padding-block: .1rem 2.5rem; }
-
-.intro h2 {
-  max-width: 23ch;
-  font-size: clamp(2.3rem, 5vw, 3.55rem);
-  line-height: 1.08;
-  text-wrap: balance;
-}
-
-.intro p {
+.intro {
   max-width: 59ch;
-  margin-top: 1rem;
+  padding-block: .1rem 1.5rem;
   font-size: 1.125rem;
 }
 
@@ -276,8 +255,6 @@ a:focus-visible {
     padding: 1.3rem 1.4rem;
   }
 
-  .profile-role { margin-top: .55rem; }
-
   .profile-links .email { flex-basis: auto; }
 }
 
@@ -302,9 +279,7 @@ a:focus-visible {
 
   .site-nav a { font-size: .875rem; }
 
-  .intro { padding-bottom: 1.85rem; }
-  .intro h2 { font-size: clamp(2rem, 7vw, 2.65rem); }
-  .intro p { font-size: 1rem; }
+  .intro { font-size: 1rem; }
   .research-heading { display: block; }
   .research-heading .entry-meta { margin-top: .18rem; }
   .section { margin-top: 1.5rem; }
@@ -322,6 +297,5 @@ a:focus-visible {
   .shell { width: 100%; }
   .page-layout { display: block; padding: 0; }
   .profile { position: static; margin-bottom: 1.5rem; }
-  .intro { padding-bottom: 1.5rem; }
   .publication, .research-entry { break-inside: avoid; }
 }
