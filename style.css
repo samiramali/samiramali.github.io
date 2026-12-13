@@ -298,7 +298,7 @@ h3 { font-size: 1.75rem; letter-spacing: -.035em; }
 }
 
 @media (max-width: 47.5rem) {
-  html { scroll-padding-top: 8rem; }
+  html { scroll-padding-top: 9rem; }
   .shell { width: calc(100% - 2.5rem); }
 
   .header-inner {
@@ -327,6 +327,10 @@ h3 { font-size: 1.75rem; letter-spacing: -.035em; }
 
   .publication-venue { grid-column: 2; justify-self: start; text-align: left; }
   .contact-inner { align-items: start; flex-direction: column; }
+}
+
+@media (max-width: 23rem) {
+  .header-inner { width: calc(100% - 2rem); }
 }
 
 @media print {
